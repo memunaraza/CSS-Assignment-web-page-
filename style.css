@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #121212, #1f1f1f);
+  color: #eee;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: #181818;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f3c623;
+  letter-spacing: 1px;
+}
+
+.search-bar input {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  background: #2c2c2c;
+  color: #fff;
+  width: 200px;
+  transition: 0.3s;
+}
+
+
+.search-bar input:focus {
+  outline: none;
+  background: #3a3a3a;
+  width: 250px;
+}
+
+nav a {
+  color: #ccc;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.4s;
+}
+
+
+nav a:hover {
+  color: #f3c623;
+}
+
+
+.container {
+  display: flex;
+  margin-top: 90px;
+}
+
+
+.sidebar {
+  position: sticky;
+  top: 100px;
+  background: #1b1b1b;
+  padding: 2rem 1rem;
+  height: 100vh;
+  width: 220px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar a {
+  display: block;
+  background: #333;
+  color: #eee;
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: linear-gradient(90deg, #f3c623, #ff7b00);
+  color: #000;
+  transform: translateX(6px);
+}
+
+
+.content {
+  flex: 1;
+  padding: 2rem 4rem;
+}
+
+.recipe-info {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.info-box {
+  background: #222;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  text-align: center;
+  flex: 1;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+
+.info-box span {
+  display: block;
+  color: #f3c623;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #f3c623;
+  margin-bottom: 0.8rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+  color: #ddd;
+}
+
+
+img {
+  margin-top: 1.5rem;
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.03);
+}
